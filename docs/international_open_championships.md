@@ -21,7 +21,7 @@
 
 **Don't miss out** on this opportunity to fellowship with Quizzing people you might otherwise never meet and to experience what we're working hard to make the most fun quiz meet in CBQ history.
 
-There’s limited space, so please email us at [ioc@cbqz.org](mailto:ioc@cbqz.org) as soon as possible to let us know of your interest in participating, either as a team or individual. This doesn’t constitute a commitment, but rather a non-binding reservation. **We need to hear from you prior to <span style="color: #c00">Monday, November 30, 2026</span>** to ensure you don’t miss out.
+There’s limited space, so please **email us at [ioc@cbqz.org](mailto:ioc@cbqz.org) as soon as possible** to let us know of your interest in participating, either as a team or individual. This doesn’t constitute a commitment, but rather a non-binding reservation.
 
 ## At Camp Activities
 
@@ -55,7 +55,7 @@ There's no official age range or limit, though IOC leadership feels the meet is 
 
 > Will there be an adult division?
 
-At this time, we’re not planning an adult division. However, if there are enough adults interested in participating in an adult division, we should have plenty of quiz room options at the camp to run a parallel adult division. If you’re interested in this, please email us at [ioc@cbqz.org](mailto:ioc@cbqz.org) as soon as possible.
+At this time, we’re not planning an adult division. However, if there are enough adults interested in participating in an adult division, we should have plenty of quiz room options at the camp to run a parallel adult division. If you’re interested, please **email us at [ioc@cbqz.org](mailto:ioc@cbqz.org) as soon as possible**.
 
 > What will be the material for the IOC 2027 meet?
 
@@ -97,4 +97,4 @@ The Pines is a new cabin facility at BLBC, located on the outskirts of Harmony S
 
 **Don't miss out** on this opportunity to fellowship with Quizzing people you might otherwise never meet and to experience what we're working hard to make the most fun quiz meet in CBQ history.
 
-There’s limited space, so please email us at [ioc@cbqz.org](mailto:ioc@cbqz.org) as soon as possible to let us know of your interest in participating, either as a team or individual. This doesn’t constitute a commitment, but rather a non-binding reservation. **We need to hear from you prior to <span style="color: #c00">Monday, November 30, 2026</span>** to ensure you don’t miss out.
+There’s limited space, so please **email us at [ioc@cbqz.org](mailto:ioc@cbqz.org) as soon as possible** to let us know of your interest in participating, either as a team or individual. This doesn’t constitute a commitment, but rather a non-binding reservation.
